@@ -23,3 +23,6 @@ Chemical Engineering student interested in:
 - Heat Exchanger Design
 - Process Simulation
 - Building Technical Projects
+
+ # Goal
+To build strong technical expertise in chemical engineering and contribute to sustainable process technologies.
